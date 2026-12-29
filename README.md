@@ -9,3 +9,20 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+
+<!-- tensortonic:start -->
+# Yan Zhao's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/dongnanzhy.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description |
+|---|---|
+| [Tensor Shape Manipulation](https://www.tensortonic.com/problems/pytorch-tensor-reshape?utm_source=github&utm_medium=community&utm_campaign=solutions) | Reshape tensors using three common PyTorch operations: flatten to collapse into 1D, squeeze to remove size-1 dimensions. |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dongnanzhy?utm_source=github&utm_medium=community&utm_campaign=solutions)
+<!-- tensortonic:end -->
