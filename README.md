@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Tensor Operations](https://www.tensortonic.com/problems/pytorch-tensor-arithmetic?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform common element-wise and matrix tensor operations: add, multiply, matmul, power, and max. |
 | [Tensor Shape Manipulation](https://www.tensortonic.com/problems/pytorch-tensor-reshape?utm_source=github&utm_medium=community&utm_campaign=solutions) | Reshape tensors using three common PyTorch operations: flatten to collapse into 1D, squeeze to remove size-1 dimensions. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dongnanzhy?utm_source=github&utm_medium=community&utm_campaign=solutions)
